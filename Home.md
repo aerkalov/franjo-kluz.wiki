@@ -1,4 +1,11 @@
-Welcome to the franjo-kluz wiki!
+Welcome to the Franjo Kluz wiki!
+
+
+## Play The Game
+
+This is a development branch. Except the unexpected!
+
+[Play it here!](<http://www.binarni.net/projects/franjo/2.0/>)
 
 # Screenshots
 
