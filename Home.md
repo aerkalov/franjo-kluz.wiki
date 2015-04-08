@@ -1,5 +1,9 @@
 Welcome to the Franjo Kluz wiki!
 
+# Game
+
+
+# History
 
 * [Research materials](https://github.com/aerkalov/franjo-kluz/wiki/Research-materials)
 
