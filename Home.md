@@ -2,6 +2,8 @@ Welcome to the Franjo Kluz wiki!
 
 # Game
 
+* [Random ideas](https://github.com/aerkalov/franjo-kluz/wiki/Random-ideas)
+* [Interesting quotes](https://github.com/aerkalov/franjo-kluz/wiki/Interesting-quotes)
 
 # History
 
